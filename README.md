@@ -75,6 +75,10 @@
   <img src="https://streak-stats.demolab.com/?user=ashish412004&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashish412004&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
+</p>
+
 ---
 
 ### 🐍 Contribution Snake
@@ -91,8 +95,4 @@
 ### 🤝 Connect With Me
 <p>
   <a href="mailto:hhshukla241099@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ashish412004&label=Profile%20views&color=1f6feb&style=flat" alt="Profile views" />
 </p>
