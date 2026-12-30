@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ashish Shukla</h1>
-<h3 align="center">Final-Year B.Tech Student | Data Science & Software Engineering</h3>
+<h3 align="center">Final-Year B.Tech CSE (Big Data Analytics) @ SRM IST Chennai | Data Science & Software Engineering</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1F6FEB&center=true&vCenter=true&width=650&lines=Final-Year+B.Tech+Student;Data+Science+%26+Machine+Learning;Building+with+Python+%26+Next.js;Open+to+Internships+%26+Opportunities" alt="Typing SVG" />
@@ -8,7 +8,7 @@
 ---
 
 ### 🚀 About Me
-- 🎓 I'm a **final-year B.Tech student**
+- 🎓 I'm a **final-year B.Tech student** in **CSE (Specialization in Big Data Analytics)** at **SRM Institute of Science and Technology, Chennai, Tamil Nadu**
 - 🔭 I'm currently working on **data science, ML and full-stack projects**
 - 🌱 I'm currently learning **advanced ML, AI tools and automation**
 - 👯 I'm looking to collaborate on **data & software projects**
