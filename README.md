@@ -1,22 +1,39 @@
-<h1 align="center">Hi 👋, I'm Ashish Shukla</h1>
-<h3 align="center">Final-Year B.Tech CSE (Big Data Analytics) @ SRM IST Chennai | Data Science & Software Engineering</h3>
+<p align="center"><img src="./banner.svg" width="100%" alt="Ashish Shukla, data science and software engineering" /></p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1F6FEB&center=true&vCenter=true&width=650&lines=Final-Year+B.Tech+Student;Data+Science+%26+Machine+Learning;Building+with+Python+%26+Next.js;Open+to+Internships+%26+Opportunities" alt="Typing SVG" />
-</p>
+Final-year B.Tech CSE (Big Data Analytics) student at SRM IST Chennai. I turn raw data and ideas into working products, and I'm **open to internships and opportunities**.
 
----
+```python
+ashish = {
+    "building": ["data science", "machine learning", "full-stack"],
+    "learning": ["advanced ML", "AI tools", "automation"],
+    "ask_me":   ["Python", "data analytics", "ML", "web dev"],
+}
+```
 
-### 🚀 About Me
-- 🎓 I'm a **final-year B.Tech student** in **CSE (Specialization in Big Data Analytics)** at **SRM Institute of Science and Technology, Chennai, Tamil Nadu**
-- 🔭 I'm currently working on **data science, ML and full-stack projects**
-- 🌱 I'm currently learning **advanced ML, AI tools and automation**
-- 👯 I'm looking to collaborate on **data & software projects**
-- 💬 Ask me about **Python, data analytics, ML and web development**
-- 📫 How to reach me: **hhshukla241099@gmail.com**
-- ⚡ Fun fact: I love turning raw data and ideas into working products
+### 📌 Featured Projects
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ashish412004/saas-analytics-dashboard">📊 SaaS Analytics</a></h3>
+<p>Revenue, funnel drop-off and A/B test results in one Streamlit dashboard.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ashish412004/olist-ecommerce-pipeline">🛒 Olist Pipeline</a></h3>
+<p>ETL into MySQL, 15 advanced SQL queries and customer segmentation.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ashish412004/ai-multilingual-indian-translator-">🌐 Indian Translator</a></h3>
+<p>English and 9 Indian languages with IndicTrans2, including speech to speech.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ashish412004/credit-risk-project">🏦 Credit Risk</a></h3>
+<p>Default risk scorecard on 1.3M+ loan records using logistic regression.</p>
+</td>
+</tr>
+</table>
 
 ### 🛠️ Tech Stack
 
@@ -52,35 +69,6 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
----
-
-### 📌 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [SaaS Analytics Dashboard](https://github.com/ashish412004/saas-analytics-dashboard) | End-to-end data analytics project simulating a real-world SaaS company — revenue tracking, business insights & hypothesis testing | Python |
-| [Olist E-commerce Pipeline](https://github.com/ashish412004/olist-ecommerce-pipeline) | Data Engineering & ETL pipeline — raw Brazilian e-commerce CSVs cleaned with Pandas and loaded into MySQL via SQLAlchemy | Python, Pandas, MySQL |
-| [AI Multilingual Indian Translator](https://github.com/ashish412004/ai-multilingual-indian-translator-) | AI translator for English + 9 Indian languages using IndicTrans2 transformer models, with Streamlit UI | Python, NLP, Streamlit |
-| [Credit Risk Project](https://github.com/ashish412004/credit-risk-project) | Risk scorecard built on 1.3M+ loan records using logistic regression to identify high-risk borrowers | Python, ML |
-
----
-
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ashish412004&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ashish412004&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ashish412004&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashish412004&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
-</p>
-
----
-
 ### 🐍 Contribution Snake
 <p align="center">
   <picture>
@@ -90,9 +78,6 @@
   </picture>
 </p>
 
----
+### 🤝 Let's connect
 
-### 🤝 Connect With Me
-<p>
-  <a href="mailto:hhshukla241099@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+📫 [hhshukla241099@gmail.com](mailto:hhshukla241099@gmail.com)
